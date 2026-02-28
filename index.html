@@ -1,0 +1,101 @@
+l<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Betman Sports Wear — Music Showroom</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+    margin:0;
+    font-family: Inter, sans-serif;
+    background: #0a0a0a;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.header {
+    padding: 24px;
+    background: #111;
+    text-align: center;
+    border-bottom: 2px solid #ffcc00;
+}
+.header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #ffcc00;
+}
+.header p {
+    color: #ccc;
+    font-size: 14px;
+    margin-top:4px;
+}
+.container {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 16px;
+    display: grid;
+    grid-gap: 32px;
+}
+.audio-card {
+    background: #1a1a1a;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.audio-card h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #ffcc00;
+}
+.audio-card audio {
+    width: 100%;
+    border-radius: 8px;
+}
+.audio-card a.download-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 12px;
+    background: #ffcc00;
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 8px;
+}
+.footer {
+    margin-top:auto;
+    text-align:center;
+    padding:16px;
+    font-size:12px;
+    color:#888;
+}
+</style>
+</head>
+<body><div class="header">
+    <h1>Betman Sports Wear</h1>
+    <p>Music Showroom — Downloadable Audio for All Devices</p>
+</div><div class="container">
+    <div class="audio-card">
+        <h2>Betman Theme Audio</h2>
+        <audio controls>
+            <source src="/betman.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <a class="download-btn" href="/betman.mp3" download>Download Betman Audio</a>
+    </div><div class="audio-card">
+    <h2>Scotland Anthem</h2>
+    <audio controls>
+        <source src="/Scotland Anthem.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <a class="download-btn" href="/Scotland Anthem.mp3" download>Download Scotland Anthem</a>
+</div>
+
+</div><div class="footer">© Betman Sports Wear 2026 — Music Showroom</div></body>
+</html>
